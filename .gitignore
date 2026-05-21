@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.csv
+*.log
+nohup.out
+.cache/
+.DS_Store
+*.egg-info/
